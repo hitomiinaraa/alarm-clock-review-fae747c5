@@ -17,3 +17,4 @@ const entry =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry + "\n", "utf8");
+// Revision note: the bleary thumb remains undefeated in product testing.
